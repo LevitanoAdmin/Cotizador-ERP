@@ -1,6 +1,6 @@
 /* Permite abrir el sistema sin internet. Siempre intenta bajar la versión más nueva
    y, si no hay conexión, usa la última copia guardada. Los datos del usuario no pasan por aquí. */
-const CACHE = 'cotizador-v4.1';
+const CACHE = 'cotizador-v4.2';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES))); });
 self.addEventListener('activate', e => {
